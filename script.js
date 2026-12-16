@@ -264,13 +264,17 @@ function generateFood() {
 
 function drawSnake() {
   snake.forEach((segment, index) => {
-    ctx.fillStyle = index === 0 ? "#00ff88" : "#00cc70";
+    ctx.fillStyle = index === 0 ? "#99FBFF" : "#00A8B5";
+    ctx.shadowColor = index === 0 ? "#00F0FF" :"00D8E6";
+    ctx.shadowblur =index === 0 ? 14 :8 ;
     ctx.fillRect(segment.x, segment.y, box, box);
   });
 }
 
 function drawFood() {
-  ctx.fillStyle = "red";
+  ctx.fillStyle = "#ff2a85";
+  ctx.shadowColor = "#FF2A85";
+  ctx.shadowBlur = 14;
   ctx.fillRect(food.x, food.y, box, box);
 }
 
@@ -321,19 +325,6 @@ function moveSnake() {
   } else {
     snake.pop();
   }
-}
-
-function endGame() {
-  gameOver = true;
-  clearInterval(gameInterval);
-
-  ctx.fillStyle = "rgba(0, 0, 0, 0.7)";
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-  ctx.fillStyle = "white";
-  ctx.font = "30px Arial";
-  ctx.textAlign = "center";
-  ctx.fillText("GAME OVER!", canvas.width / 2, canvas.height / 2);
 }
 
 function togglePause() {
@@ -392,6 +383,19 @@ function startGame() {
   gameInterval = setInterval(gameLoop, 150);
 }
 
+
+function endGame() {
+  gameOver = true;
+  clearInterval(gameInterval);
+
+  ctx.fillStyle = "rgba(0, 0, 0, 0.7)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  ctx.fillStyle = "white";
+  ctx.font = "30px Arial";
+  ctx.textAlign = "center";
+  ctx.fillText("GAME OVER!", canvas.width / 2, canvas.height / 2);
+}
 document.addEventListener("keydown", function(event) {
   if (gameOver) return;
 

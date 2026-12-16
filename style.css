@@ -2,7 +2,7 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #1a1a2e;
+    background-color: #0D0E1B;
     color: white;
     font-family: Arial, sans-serif;
     text-align: center;
@@ -10,7 +10,8 @@ body {
 
 h1 {
     margin-top: 30px;
-    color: #00ff88;
+    color: #00F0FF;
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.75), 0 0 22px rgba(0, 240, 255, 0.35);
 }
 
 .game-container {
@@ -23,8 +24,9 @@ h1 {
 }
 
 canvas {
-    background-color: #111;
-    border: 3px solid #00ff88;
+    background-color: #070811;
+    border: 3px solid #00F0FF;
+    box-shadow: 0 0 18px rgba(0, 240, 255, 0.45);
 }
 .score-container {
     display: flex;
@@ -40,29 +42,68 @@ canvas {
 }
 
 .score {
-    color: #00ff88;
+    color: #00F0FF;
 }
 
 .high-score {
-    color: #ffd700;
+    color: #FF2A85;
+    text-shadow: 0 0 10px rgba(255, 42, 133, 0.7);
 }
 
 #restart-btn{
     padding : 10px 20px;
     font-size : 16px;
-    background-color: #00ff88;
-    color: #111;
+    background-color: #00F0FF;
+    color: #070811;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom : 15px;
+    box-shadow: 0 0 14px rgba(0, 240, 255, 0.55);
+}
+#restart-btn:hover{
+    background-color: #7AF8FF;
+    color : #070811;
+    box-shadow: 0 0 20px rgba(122, 248, 255, 0.85);
+}
+
+#start-btn{
+    padding : 10px 20px;
+    font-size : 16px;
+    background-color: #00F0FF;
+    color: #070811;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom : 15px;
+    box-shadow: 0 0 14px rgba(0, 240, 255, 0.55);
+}
+#start-btn:hover{
+    background-color: #7AF8FF;
+    color : #070811;
+    box-shadow: 0 0 20px rgba(122, 248, 255, 0.85);
+}
+
+#pause-btn{
+    padding : 10px 20px;
+    font-size : 16px;
+    background-color: #00F0FF;
+    color: #070811;
     border: none;
     border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
     margin-bottom : 15px;
 }
-#restart-btn:hover{
-    background-color: #00cc70;
+#pause-btn:hover{
+    background-color: #7AF8FF;
+    color : #070811;
+    box-shadow: 0 0 20px rgba(122, 248, 255, 0.85);
 }
 
-#start-btn{
+/* #start-btn{
     padding : 10px 20px;
     font-size : 16px;
     background-color: #00ff88;
@@ -90,4 +131,4 @@ canvas {
 }
 #pause-btn:hover{
     background-color: #00cc70;
-}
+} */
