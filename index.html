@@ -9,7 +9,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body data-theme="neon">
+    <div class ="theme-selector">
+        <button class="theme-btn active" data-theme="neon">Neon</button>
+        <button class="theme-btn " data-theme="nature">Nature</button>
+        <button class="theme-btn " data-theme="purple">purple</button>
+        <button class="theme-btn " data-theme="classic">classic</button>
+    </div>
 
     <h1>Snake Game</h1>
 
@@ -25,10 +31,11 @@
             </div>
 
         </div>
-        <button id="start-btn">Start Game</button>
-        <button id="restart-btn">Restart Game</button>
-        <button id="pause-btn">Pause</button>
-        <canvas id="game-board" width="400" height="400"></canvas>
+        <div class ="controls">
+            <button id="start-btn">Start Game</button>
+            <button id="pause-btn">Pause</button>
+        </div>
+            <canvas id="game-board" width="400" height="400"></canvas>
     </div>
 
     <script src="script.js"></script>
